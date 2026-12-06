@@ -1,0 +1,7 @@
+CUSTOMER_ID,CUSTOMER_NAME,EMAIL,COUNTRY,CITY,PHONE,CREATED_DATE,UPDATED_AT
+101,John Tan,john@example.com,Malaysia,Kuala Lumpur,0100000101,2026-01-01,2026-01-01 10:00:00
+102,Mary Lim,mary@example.com,Malaysia,Penang,0100000102,2026-01-01,2026-01-01 10:00:00
+103,David Kumar,david@example.com,Singapore,Singapore,,2026-01-01,2026-01-01 10:00:00
+104,Linda Lee,,Malaysia,Johor,0100000104,2026-01-01,2026-01-01 10:00:00
+105,Alex Wong,alex@example.com,Malaysia,Ipoh,0100000105,2026-01-01,2026-01-01 10:00:00
+102,Mary Lim,mary@example.com,Malaysia,Cyberjaya,0100000102,2026-01-01,2026-01-03 10:00:00
